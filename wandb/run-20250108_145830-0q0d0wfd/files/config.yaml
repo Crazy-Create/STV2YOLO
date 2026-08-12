@@ -1,0 +1,216 @@
+_wandb:
+    value:
+        cli_version: 0.19.2
+        m: []
+        python_version: 3.8.19
+        t:
+            "1":
+                - 1
+                - 41
+                - 55
+            "2":
+                - 1
+                - 41
+                - 55
+            "3":
+                - 16
+                - 23
+                - 55
+            "4": 3.8.19
+            "5": 0.19.2
+            "8":
+                - 3
+                - 5
+            "12": 0.19.2
+            "13": windows-amd64
+adam:
+    value: false
+artifact_alias:
+    value: latest
+batch_size:
+    value: 8
+bbox_interval:
+    value: -1
+bucket:
+    value: ""
+cache:
+    value: null
+cfg:
+    value: ""
+data:
+    value: data\coco128.yaml
+data_dict:
+    value:
+        download: https://github.com/ultralytics/yolov5/releases/download/v1.0/coco128.zip
+        names:
+            - person
+            - bicycle
+            - car
+            - motorcycle
+            - airplane
+            - bus
+            - train
+            - truck
+            - boat
+            - traffic light
+            - fire hydrant
+            - stop sign
+            - parking meter
+            - bench
+            - bird
+            - cat
+            - dog
+            - horse
+            - sheep
+            - cow
+            - elephant
+            - bear
+            - zebra
+            - giraffe
+            - backpack
+            - umbrella
+            - handbag
+            - tie
+            - suitcase
+            - frisbee
+            - skis
+            - snowboard
+            - sports ball
+            - kite
+            - baseball bat
+            - baseball glove
+            - skateboard
+            - surfboard
+            - tennis racket
+            - bottle
+            - wine glass
+            - cup
+            - fork
+            - knife
+            - spoon
+            - bowl
+            - banana
+            - apple
+            - sandwich
+            - orange
+            - broccoli
+            - carrot
+            - hot dog
+            - pizza
+            - donut
+            - cake
+            - chair
+            - couch
+            - potted plant
+            - bed
+            - dining table
+            - toilet
+            - tv
+            - laptop
+            - mouse
+            - remote
+            - keyboard
+            - cell phone
+            - microwave
+            - oven
+            - toaster
+            - sink
+            - refrigerator
+            - book
+            - clock
+            - vase
+            - scissors
+            - teddy bear
+            - hair drier
+            - toothbrush
+        nc: 80
+        path: ../datasets/coco128
+        test: null
+        train: ..\datasets\coco128\images\train2017
+        val: ..\datasets\coco128\images\train2017
+device:
+    value: ""
+entity:
+    value: null
+epochs:
+    value: 30
+evolve:
+    value: null
+exist_ok:
+    value: false
+freeze:
+    value: 0
+hyp:
+    value:
+        anchor_t: 4
+        box: 0.05
+        cls: 0.5
+        cls_pw: 1
+        copy_paste: 0
+        degrees: 0
+        fl_gamma: 0
+        fliplr: 0.5
+        flipud: 0
+        hsv_h: 0.015
+        hsv_s: 0.7
+        hsv_v: 0.4
+        iou_t: 0.2
+        lr0: 0.01
+        lrf: 0.1
+        mixup: 0
+        momentum: 0.937
+        mosaic: 1
+        obj: 1
+        obj_pw: 1
+        perspective: 0
+        scale: 0.5
+        shear: 0
+        translate: 0.1
+        warmup_bias_lr: 0.1
+        warmup_epochs: 3
+        warmup_momentum: 0.8
+        weight_decay: 0.0005
+image_weights:
+    value: false
+imgsz:
+    value: 640
+label_smoothing:
+    value: 0
+linear_lr:
+    value: false
+local_rank:
+    value: -1
+multi_scale:
+    value: false
+name:
+    value: exp
+noautoanchor:
+    value: false
+nosave:
+    value: false
+noval:
+    value: false
+patience:
+    value: 100
+project:
+    value: runs\train
+quad:
+    value: false
+rect:
+    value: false
+resume:
+    value: false
+save_dir:
+    value: runs\train\exp6
+save_period:
+    value: -1
+single_cls:
+    value: false
+sync_bn:
+    value: false
+upload_dataset:
+    value: false
+weights:
+    value: yolov5s.pt
+workers:
+    value: 8

@@ -1,0 +1,15 @@
+{"time":"2025-01-08T15:02:46.3384486+08:00","level":"INFO","msg":"stream: starting","core version":"0.19.2","symlink path":"D:\\Pycharm\\tph-yolov5-main\\wandb\\run-20250108_150245-82vwf4pc\\logs\\debug-core.log"}
+{"time":"2025-01-08T15:02:46.595938+08:00","level":"INFO","msg":"created new stream","id":"82vwf4pc"}
+{"time":"2025-01-08T15:02:46.595938+08:00","level":"INFO","msg":"stream: started","id":"82vwf4pc"}
+{"time":"2025-01-08T15:02:46.5961157+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"82vwf4pc"}
+{"time":"2025-01-08T15:02:46.5961157+08:00","level":"INFO","msg":"sender: started","stream_id":"82vwf4pc"}
+{"time":"2025-01-08T15:02:46.5961157+08:00","level":"INFO","msg":"handler: started","stream_id":"82vwf4pc"}
+{"time":"2025-01-08T15:02:48.0811659+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-01-08T15:04:30.8028556+08:00","level":"INFO","msg":"stream: closing","id":"82vwf4pc"}
+{"time":"2025-01-08T15:04:30.8028556+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-01-08T15:04:30.8033596+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-01-08T15:04:32.0526123+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-01-08T15:04:32.940333+08:00","level":"INFO","msg":"handler: closed","stream_id":"82vwf4pc"}
+{"time":"2025-01-08T15:04:32.940333+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"82vwf4pc"}
+{"time":"2025-01-08T15:04:32.940333+08:00","level":"INFO","msg":"sender: closed","stream_id":"82vwf4pc"}
+{"time":"2025-01-08T15:04:32.9408559+08:00","level":"INFO","msg":"stream: closed","id":"82vwf4pc"}

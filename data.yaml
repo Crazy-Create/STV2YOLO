@@ -1,0 +1,48 @@
+##云服务器训练yolo
+## Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+#
+#train: /hy-tmp/ultralytics-main/datasets/zhebeichnag_datasets/train/images
+#val: /hy-tmp/ultralytics-main/datasets/zhebeichnag_datasets/test/images
+#test: /hy-tmp/ultralytics-main/datasets/zhebeichnag_datasets/test/images
+train: /hy-tmp/datasets/VisDrone/VisDrone2019-DET-train/images
+val: /hy-tmp/datasets/VisDrone/VisDrone2019-DET-val/images
+test: /hy-tmp/datasets/VisDrone/VisDrone2019-DET-test-challenge/images
+
+#本地训练yolo
+#path: D:\Pycharm\datasets  # dataset root dir
+#train: D:\Pycharm\datasets\zhebeichnag_datasets\train\images  # train images (relative to 'path')  6471 images
+#val: D:\Pycharm\datasets\zhebeichnag_datasets\test\images  # val images (relative to 'path')  548 images
+#test: D:\Pycharm\datasets\zhebeichnag_datasets\test\images  # test images (optional)  1610 images
+
+#
+## Classes
+##nc: 7  # number of classes
+##names: ['yellow_hat', 'blue_hat', 'white_hat','red_hat','red_shirt','work_shirt','head']
+#
+nc: 10  # number of classes
+names: ['pedestrian', 'people', 'bicycle', 'car', 'van', 'truck', 'tricycle', 'awning-tricycle', 'bus', 'motor']
+
+
+
+#云服务器训练yolo
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+
+#
+#train: /hy-tmp/datasets/AiRBird-UAV/AieBird-UAV/light0/images/train
+#val: /hy-tmp/datasets/AiRBird-UAV/AieBird-UAV/light0/images/val
+#test: /hy-tmp/datasets/AiRBird-UAV/AieBird-UAV/light0/images/test
+#train_labels: /hy-tmp/datasets/AiRBird-UAV/AieBird-UAV/light0/labels/train
+#val_labels: /hy-tmp/datasets/AiRBird-UAV/AieBird-UAV/light0/labels/val
+#test_labels: /hy-tmp/datasets/AiRBird-UAV/AieBird-UAV/light0/labels/test
+##本地训练yolo
+#
+##train: D:\Pycharm\datasets\AiRBird-UAV\AieBird-UAV\light0\images\train
+##val: D:\Pycharm\datasets\AiRBird-UAV\AieBird-UAV\light0\images\val
+##test: D:\Pycharm\datasets\AiRBird-UAV\AieBird-UAV\light0\images\test
+##
+##train_labels: D:/Pycharm/datasets/AiRBird-UAV/AieBird-UAV/light0/labels/train
+##val_labels: D:/Pycharm/datasets/AiRBird-UAV/AieBird-UAV/light0/labels/val
+##test_labels: D:/Pycharm/datasets/AiRBird-UAV/AieBird-UAV/light0/labels/test
+#
+#nc: 5  # number of classes
+#names: ['Egret', 'Heron', 'Cormorant', 'Spoonbill', 'Other']
